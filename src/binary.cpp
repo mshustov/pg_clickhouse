@@ -127,6 +127,7 @@ extern "C"
 		{
 			options = new ClientOptions();
 			options->SetPingBeforeQuery(true);
+			options->SetClientName("pg_clickhouse");
 
 			if (details->host)
 			{
